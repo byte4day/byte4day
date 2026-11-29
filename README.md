@@ -1,5 +1,9 @@
 # byte4day
 
+<p align="center">
+  <img src="assets/pixel-hero-animated.svg" width="100%" alt="byte4day animated pixel art banner" />
+</p>
+
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
 │ ░█▄▄▄░ ░█░█░ ░▀░ ░█▀█░ ░█▀▀░ ░█░█░ ░█▀█░ ░█░█                         │

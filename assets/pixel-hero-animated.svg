@@ -1,0 +1,67 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1020"/>
+      <stop offset="100%" stop-color="#05060c"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" stroke="#1f2438" stroke-width="1"/>
+    </pattern>
+    <style>
+      .glow { filter: drop-shadow(0 0 6px #56f0ff); }
+      .txt { font-family: 'Courier New', monospace; letter-spacing: 1px; }
+      .blink { animation: blink 1.2s steps(2, end) infinite; }
+      .scan { animation: scan 5s linear infinite; }
+      .flicker { animation: flicker 2.6s infinite; }
+      .star1 { animation: twinkle 1.3s steps(2, end) infinite; }
+      .star2 { animation: twinkle 1.9s steps(2, end) infinite; }
+      .star3 { animation: twinkle 2.5s steps(2, end) infinite; }
+      @keyframes blink { 0%,48% {opacity:1} 49%,100% {opacity:.2} }
+      @keyframes scan { 0% {transform: translateY(-320px)} 100% {transform: translateY(320px)} }
+      @keyframes twinkle { 0%,50%,100% {opacity:.2} 25%,75% {opacity:1} }
+      @keyframes flicker {
+        0%,18%,22%,45%,100% { opacity: 1; }
+        20%,21%,47% { opacity: .88; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.7"/>
+
+  <g class="flicker">
+    <rect x="24" y="24" width="1152" height="272" rx="8" fill="#0a0b13" stroke="#2fe3ff" stroke-width="2"/>
+    <rect x="24" y="24" width="1152" height="36" fill="#101729" stroke="#2fe3ff" stroke-width="2"/>
+    <circle cx="52" cy="42" r="7" fill="#ff5f57"/>
+    <circle cx="76" cy="42" r="7" fill="#febc2e"/>
+    <circle cx="100" cy="42" r="7" fill="#28c840"/>
+  </g>
+
+  <text x="130" y="47" class="txt glow" fill="#9df7ff" font-size="16">BYTE4DAY // PIXEL OPS TERMINAL</text>
+  <text x="980" y="47" class="txt blink" fill="#77ffa9" font-size="14">ONLINE</text>
+
+  <text x="70" y="110" class="txt glow" fill="#52e6ff" font-size="42">byte4day</text>
+  <text x="70" y="145" class="txt" fill="#c7d2ff" font-size="18">AI AGENTS  ·  TERMINAL SYSTEMS  ·  AUTOMATION</text>
+  <text x="70" y="178" class="txt" fill="#8fa2da" font-size="15">$ ship_fast --clean --reliable</text>
+
+  <rect x="70" y="210" width="580" height="20" fill="#0e1322" stroke="#2fe3ff"/>
+  <rect x="72" y="212" width="420" height="16" fill="#2fe3ff">
+    <animate attributeName="width" values="240;500;380;520;420" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="665" y="225" class="txt" fill="#9df7ff" font-size="12">BUILD XP</text>
+
+  <text x="70" y="262" class="txt" fill="#77ffa9" font-size="14">[LIVE] terminal-mcp</text>
+  <text x="280" y="262" class="txt" fill="#c7d2ff" font-size="14">[LIVE] gta6-clipper</text>
+  <text x="520" y="262" class="txt" fill="#c7d2ff" font-size="14">[LIVE] nummode</text>
+  <text x="700" y="262" class="txt" fill="#c7d2ff" font-size="14">[LIVE] devops-agent</text>
+
+  <g fill="#9df7ff">
+    <rect x="1040" y="110" width="4" height="4" class="star1"/>
+    <rect x="1080" y="140" width="4" height="4" class="star2"/>
+    <rect x="1120" y="120" width="4" height="4" class="star3"/>
+    <rect x="1060" y="180" width="4" height="4" class="star2"/>
+    <rect x="1105" y="200" width="4" height="4" class="star1"/>
+  </g>
+
+  <rect class="scan" x="24" y="0" width="1152" height="24" fill="#8bf3ff" opacity=".08"/>
+</svg>
