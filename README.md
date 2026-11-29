@@ -1,3 +1,67 @@
+# byte4day
+
+```text
++---------------------------------------------------------------+
+|  BYTE4DAY :: PROFILE TERMINAL                                 |
+|  status: online | mode: build fast, ship clean               |
++---------------------------------------------------------------+
+|  Linux-first builder focused on AI tools, automation, and     |
+|  practical developer systems.                                 |
++---------------------------------------------------------------+
+```
+
+## About
+
+- Builder and tinkerer shipping useful tools fast
+- Focused on AI workflows, terminal tooling, and automation
+- Comfortable across frontend, backend, and infra glue
+- Prefer simple systems that are reliable and easy to run
+
+## Tech Stack
+
+```text
+Languages   : TypeScript, JavaScript, Python
+Runtime     : Node.js, Linux shell
+Interfaces  : MCP, REST, WebSocket
+Infra       : Cloudflare tunnels, GitHub Actions, systemd
+Editor Flow : Cursor, CLI-first workflows
+```
+
+## Projects
+
+### [terminal-mcp](https://github.com/byte4day/terminal-mcp)
+
+Cross-platform terminal MCP server for Claude and ChatGPT with:
+
+- Local xterm.js GUI
+- Sudo password input panel
+- Dangerous-command confirmation gate
+- Sticky tunnel URL behavior
+- Optional permanent hostname mode
+
+### Upcoming Builds
+
+```text
+[WIP] terminal-mcp-agent-presets
+      One-click task presets for ops and dev workflows
+
+[WIP] terminal-mcp-session-recorder
+      Session capture and replay for debugging and demos
+
+[WIP] terminal-mcp-policy-pack
+      Reusable command policy profiles by environment
+```
+
+## Now
+
+- Improving terminal-first AI operator tooling
+- Hardening runtime behavior and setup flow
+- Polishing docs and onboarding paths
+
+## Contact
+
+- GitHub: [@byte4day](https://github.com/byte4day)
+
 <div align="center">
 
 <picture>
