@@ -55,7 +55,7 @@ For Claude Code, Cursor, Codex and Antigravity. One clone installs them all:
 git clone https://github.com/byte4day/skills && cd skills && ./install.sh
 ```
 
-| | |
+| Skill | What it does |
 |---|---|
 | [**nummode**](https://github.com/byte4day/nummode) | Paste a big prompt; it routes the right skills, does the work and verifies it. |
 | [**deep-research**](https://github.com/byte4day/deep-research) | Reads primary sources, keeps a claim-and-source ledger, checks every link and quote before answering. |
@@ -65,7 +65,7 @@ git clone https://github.com/byte4day/skills && cd skills && ./install.sh
 
 ## Also built
 
-| | |
+| Project | What it does |
 |---|---|
 | [**Modu**](https://modu.ubits.tech) | AI operator for Discord, Slack and WhatsApp: plans each change, waits for your OK, keeps an undo. |
 | [**terminal-mcp**](https://github.com/byte4day/terminal-mcp) | MCP server giving Claude and ChatGPT controlled shell access, with a local GUI for confirmations and sudo. |
