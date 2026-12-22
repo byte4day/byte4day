@@ -8,10 +8,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC_CANDIDATES = [
-    Path("/tmp/src.svg"),
-    ROOT / "assets" / "profile.original.svg",
-]
+SOURCE = ROOT / "assets" / "profile.original.svg"
 OUT = ROOT / "assets" / "profile.svg"
 
 DX = 70
@@ -92,12 +89,9 @@ def normalize_icon_y(body: str) -> str:
 
 
 def main() -> None:
-    src_path = next((p for p in SRC_CANDIDATES if p.exists()), None)
-    if src_path is None:
-        raise SystemExit(
-            "Need pristine source at /tmp/src.svg (git show c3306c5:assets/profile.svg)"
-        )
-    src = src_path.read_text()
+    if not SOURCE.is_file():
+        raise SystemExit(f"Missing profile source: {SOURCE}")
+    src = SOURCE.read_text(encoding="utf-8")
 
     arch_lines = re.findall(
         r'<text x="30" y="(\d+)" xml:space="preserve">(.*?)</text>', src
@@ -191,8 +185,8 @@ def main() -> None:
         '<tspan fill="#58a6ff">OS: </tspan>',
         '<tspan fill="#58a6ff">Role: </tspan>',
     )
-    OUT.write_text(text)
-    ET.parse(OUT)
+    ET.fromstring(text)
+    OUT.write_text(text, encoding="utf-8")
     print(f"Wrote {OUT} ({OUT.stat().st_size} bytes, {text.count('<animate')} animates)")
 
 
