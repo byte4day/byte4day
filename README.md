@@ -1,94 +1,89 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/sunrise.png" />
+    <img src="assets/sunrise.gif" width="100%" alt="Numan Hayder · byte4day. ASCII birds fly over a lakeside cabin at sunrise." />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-dark.svg" width="600" alt="byte4day. Numan Hayder: developer tools, AI agents and Linux desktop software." />
-</picture>
+<p align="center">
+  <a href="https://www.numan.fun"><b>numan.fun</b></a> /
+  <a href="https://www.numan.fun/cv.pdf">CV</a> /
+  <a href="https://github.com/byte4day?tab=repositories">Repos</a> /
+  <a href="https://github.com/byte4day/skills">Skills</a>
+</p>
 
-**I build tools that let AI agents do real work — and the Linux desktop I do it on.**<br />
-<sub>Currently at <a href="https://github.com/UBITS-Technologies">UBITS Technologies</a>, building <a href="https://modu.ubits.tech">Modu</a>.</sub>
+**Hi, I’m Numan.** I like building little things that change how I use my computer. Sometimes that’s a music player at the top of my screen. Sometimes it’s an entire Linux desktop so an AI agent can use Firefox without stealing my mouse.
 
-<a href="https://www.numan.fun"><img src="https://img.shields.io/badge/numan.fun-0d1117?style=flat-square&logo=googlechrome&logoColor=e3b341" alt="numan.fun" /></a>
-<a href="https://www.numan.fun/cv.pdf"><img src="https://img.shields.io/badge/CV-0d1117?style=flat-square&logo=readthedocs&logoColor=e3b341" alt="CV" /></a>
-<a href="https://github.com/byte4day?tab=repositories"><img src="https://img.shields.io/badge/all_repos-0d1117?style=flat-square&logo=github&logoColor=e3b341" alt="All repositories" /></a>
-<a href="https://github.com/byte4day?tab=followers"><img src="https://img.shields.io/github/followers/byte4day?style=flat-square&color=0d1117&labelColor=0d1117&logo=github&logoColor=e3b341&label=followers" alt="Followers" /></a>
+I’m building [Modu](https://modu.ubits.tech) at [UBITS Technologies](https://github.com/UBITS-Technologies). It lets teams review and approve changes in Discord, Slack and WhatsApp.
 
-</div>
+## My desktop toolkit
 
-<br />
+<p align="center">
+  <a href="https://github.com/byte4day/terminal-linux"><img src="assets/linux.png" width="49%" alt="terminal-linux · Give an agent its own Linux desktop" /></a>
+  <a href="https://github.com/byte4day/nummode"><img src="assets/num.png" width="49%" alt="nummode · Pick skills for a coding task" /></a><br />
+  <a href="https://github.com/byte4day/away-cli"><img src="assets/away.png" width="49%" alt="Away CLI · Approve a coding agent’s requests from WhatsApp" /></a>
+  <a href="https://github.com/byte4day/lost-island-archcraft-sway"><img src="assets/island.png" width="49%" alt="Lost Island · Desktop controls for Sway" /></a>
+</p>
 
-## Featured
+**At the keyboard** · [terminal-linux](https://github.com/byte4day/terminal-linux) lets me watch an agent use a separate desktop and take over mid-task. For a bigger job, I give [nummode](https://github.com/byte4day/nummode) the whole brief. It picks the skills to use and checks the work.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/byte4day/terminal-linux"><img src="https://raw.githubusercontent.com/byte4day/terminal-linux/main/assets/screenshot-hero.png" alt="terminal-linux: an agent terminal next to a Firefox window on a separate Linux desktop" /></a>
-      <h3><a href="https://github.com/byte4day/terminal-linux">terminal-linux</a></h3>
-      A separate Linux desktop for computer-use agents. Watch and control it from your terminal while the agent clicks, types and browses — without touching your own session.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/byte4day/second-look"><img src="https://raw.githubusercontent.com/byte4day/second-look/main/docs/brand/second-look-project-3x2.png" alt="Second Look: a scam check marking suspicious phrases in a bank message" /></a>
-      <h3><a href="https://github.com/byte4day/second-look">Second Look</a></h3>
-      A calm scam coach for older adults. Check a message, practise with a pretend scammer, get help fast. Built for the Build Anything hackathon, 2026.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/byte4day/lost-island-archcraft-sway"><img src="https://raw.githubusercontent.com/byte4day/lost-island-archcraft-sway/main/media/card.png" height="300" alt="Lost Island control panel on Sway: toggles, volume, agent launchers" /></a>
-      <h3 align="left"><a href="https://github.com/byte4day/lost-island-archcraft-sway">Lost Island</a> · Sway</h3>
-      <p align="left">A black dynamic island for Linux: music, toggles, focus timer, screen recording and one-tap Claude / Codex / Cursor.</p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/byte4day/lost-island-windows"><img src="https://raw.githubusercontent.com/byte4day/lost-island-windows/main/media/card.png" height="300" alt="Lost Island for Windows: music player, Claude Code permission prompt, quick toggles" /></a>
-      <h3 align="left"><a href="https://github.com/byte4day/lost-island-windows">Lost Island</a> · Windows</h3>
-      <p align="left">The same island in C++ and Direct2D, with live activities and Claude Code status — see the moment an agent needs you.</p>
-    </td>
-  </tr>
-</table>
+**Away from it** · [Away CLI](https://github.com/byte4day/away-cli) brings progress updates and approval requests to WhatsApp. Back at my desk, Lost Island puts music and quick controls within reach on [Sway](https://github.com/byte4day/lost-island-archcraft-sway) and [Windows](https://github.com/byte4day/lost-island-windows).
 
-## Agent skills
+## Beyond the desktop
 
-For Claude Code, Cursor, Codex and Antigravity. One clone installs them all:
+[**Second Look**](https://github.com/byte4day/second-look) · What would you do if a message claiming to be from your bank asked you to act immediately? Older adults can practise that conversation with a simulated scammer and learn which phrases to question.
 
-```sh
-git clone https://github.com/byte4day/skills && cd skills && ./install.sh
-```
+[**QuranFlow**](https://github.com/byte4day/quranflow) · One of my shortest commands is `play-quran yasin`. It starts a recitation in the background while I work.
 
-| Skill | What it does |
-|---|---|
-| [**nummode**](https://github.com/byte4day/nummode) | Paste a big prompt; it routes the right skills, does the work and verifies it. |
-| [**deep-research**](https://github.com/byte4day/deep-research) | Reads primary sources, keeps a claim-and-source ledger, checks every link and quote before answering. |
-| [**Copycat**](https://github.com/byte4day/Copycat) | See it, understand it, rebuild it: inspects a UI in a real browser, rebuilds it in your stack, then diffs. |
-| [**Product Video**](https://github.com/byte4day/claude-video-skill) | Product or game → researched storyboard → Remotion / Three.js → QA → MP4. |
-| [**DevOps Agent**](https://github.com/byte4day/devops-agent) | Lets a coding agent deploy, debug and roll back an app — and prove it's healthy. |
+[**AyahPath**](https://github.com/byte4day/AyahPath) · A place to read Qur’anic verses and Hadith, write down reflections and keep track of prayers.
 
-## Also built
-
-| Project | What it does |
-|---|---|
-| [**Modu**](https://modu.ubits.tech) | AI operator for Discord, Slack and WhatsApp: plans each change, waits for your OK, keeps an undo. |
-| [**terminal-mcp**](https://github.com/byte4day/terminal-mcp) | MCP server giving Claude and ChatGPT controlled shell access, with a local GUI for confirmations and sudo. |
-| [**GTA 6 Clipper**](https://github.com/byte4day/gta6-clipper) | Records streams and cuts fast 9:16 clips. |
-| [**AI Usage**](https://github.com/byte4day/AI-Usage-Extension) | Cursor, Claude and Codex usage limits in GNOME Shell and a Windows widget. |
-| [**QuranFlow**](https://github.com/byte4day/quranflow) | `play-quran yasin` — recitation in the background while you code. |
-| [**AyahPath**](https://github.com/byte4day/AyahPath) | Qur'anic guidance and Hadith for life's challenges: daily verses, prayer tracking, journaling. |
+## Skills, experiments & source
 
 <details>
-<summary><b>More experiments</b></summary>
-<br />
+<summary><b>Try nummode or install the full set of skills</b></summary>
 
-[PxForge](https://github.com/byte4day/PxForge) — codebase → AI-ready context document ·
-[NezoPer](https://github.com/byte4day/NezoPer) — WhatsApp AI assistant with memory ·
-[WhiteBoard](https://github.com/byte4day/WhiteBoard) — Tkinter drawing board ·
-[bite-watch](https://github.com/byte4day/bite-watch) — from "what should I watch?" to watching ·
-[makeup skill](https://github.com/byte4day/Claude-makeup-skill) ·
-[AI OS spec](https://github.com/byte4day/byte4day-ai-idea) — voice-first personal AI design
+Start with the [skills repository](https://github.com/byte4day/skills). The first command inside the folder lists each skill and tells you which dependencies are missing.
+
+```sh
+git clone https://github.com/byte4day/skills
+cd skills
+./install.sh --list
+./install.sh nummode
+```
+
+For the whole collection, preview the steps with `./install.sh --dry-run`, then run `./install.sh` and restart your coding agent.
+
+| If you want to… | Start here |
+| --- | --- |
+| Trace a claim back to its source | [Deep Research](https://github.com/byte4day/deep-research) |
+| Compare a rebuilt page with the original | [Copycat](https://github.com/byte4day/Copycat) |
+| Turn a storyboard into a product demo | [Product Video](https://github.com/byte4day/claude-video-skill) |
+| Check a deployment or roll it back | [DevOps Agent](https://github.com/byte4day/devops-agent) |
+
+</details>
+
+<details>
+<summary><b>Desktop utilities, assistants and experiments</b></summary>
+
+- **On the desktop** · Check model limits with [AI Usage](https://github.com/byte4day/AI-Usage-Extension), sketch in [WhiteBoard](https://github.com/byte4day/WhiteBoard) or cut vertical clips with [GTA 6 Clipper](https://github.com/byte4day/gta6-clipper).
+- **In the terminal** · [terminal-mcp](https://github.com/byte4day/terminal-mcp) adds local approvals for shell commands. [PxForge](https://github.com/byte4day/PxForge) turns a repository into a single context document.
+- **In chat** · [NezoPer](https://github.com/byte4day/NezoPer) remembers WhatsApp conversations. [bite-watch](https://github.com/byte4day/bite-watch) helps pick a film, and [Makeup Guide](https://github.com/byte4day/Claude-makeup-skill) asks about preferences before recommending products.
+- **On paper** · [My AI OS concept](https://github.com/byte4day/byte4day-ai-idea) explores what it might feel like to run a computer by voice.
+
+</details>
+
+<details>
+<summary><b>Behind the pixels</b></summary>
+
+The letters above are built from rows of `#` characters. The ripples are strings of `~`. The birds change shape as they cross the lake. Both scenes loop every eight seconds.
+
+I drew each frame with JavaScript and encoded the loops with FFmpeg. [Open the drawing code](scripts/ascii.cjs) to change the palette, move the cabin or adjust the train speed.
 
 </details>
 
 <br />
 
-<div align="center">
-<sub>Python · TypeScript · C++ · Node · Playwright · GTK4 · Direct2D · MCP · Remotion · Three.js · Linux</sub>
-</div>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/night.png" />
+  <img src="assets/night.gif" width="100%" alt="~/byte4day $ exit · A train rolls across a bridge under a crescent moon." />
+</picture>
