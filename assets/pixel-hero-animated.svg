@@ -37,10 +37,10 @@
     <circle cx="100" cy="42" r="7" fill="#28c840"/>
   </g>
 
-  <text x="130" y="47" class="txt glow" fill="#9df7ff" font-size="16">BYTE4DAY // PIXEL OPS TERMINAL</text>
+  <text x="130" y="47" class="txt glow" fill="#9df7ff" font-size="16">NUMANCLI // PIXEL OPS TERMINAL</text>
   <text x="980" y="47" class="txt blink" fill="#77ffa9" font-size="14">ONLINE</text>
 
-  <text x="70" y="110" class="txt glow" fill="#52e6ff" font-size="42">byte4day</text>
+  <text x="70" y="110" class="txt glow" fill="#52e6ff" font-size="42">numancli</text>
   <text x="70" y="145" class="txt" fill="#c7d2ff" font-size="18">AI AGENTS  ·  TERMINAL SYSTEMS  ·  AUTOMATION</text>
   <text x="70" y="178" class="txt" fill="#8fa2da" font-size="15">$ ship_fast --clean --reliable</text>
 

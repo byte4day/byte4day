@@ -28,7 +28,7 @@ FRAMES = 48              # keyframes per turn; linear interpolation in between
 TURN_SECONDS = 20        # one full turn
 INNER_SCALE = 0.42       # size of the inner dual relative to the outer solid
 
-NAME = "byte4day"
+NAME = "numancli"
 TAGLINE = "Numan Hayder · developer tools, AI agents and Linux desktop software"
 
 THEMES = {
